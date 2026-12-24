@@ -3,66 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Downwind Privacy Policy</title>
+<title>Downwind, a VR hunting game</title>
+<meta name="description" content="Downwind is a VR hunting game set in an Appalachian-style forest, where deer, foxes and bears can see, hear and smell you.">
+<meta property="og:title" content="Downwind">
+<meta property="og:description" content="A VR hunting game about patience. The animals can see, hear and smell you.">
+<meta property="og:image" content="https://jakefrizzz.github.io/downwind/img/share.jpg">
+<meta property="og:url" content="https://jakefrizzz.github.io/downwind/">
+<link rel="icon" href="img/icon.png">
 <style>
-body{margin:0;background:#f6f1e7;color:#22201c;font:17px/1.6 Georgia,serif}
-main{max-width:680px;margin:0 auto;padding:48px 20px 72px}
-h1{font-size:34px;line-height:1.2;margin:0 0 4px}
-h2{font-size:21px;margin:36px 0 8px}
-p,ul{margin:0 0 14px}
+:root{color-scheme:dark;--ground:#0a1113;--cream:#f6e7cb;--soft:#c9bda6;--amber:#f09a4c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--cream);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+img{display:block;width:100%;height:auto}
+h1{margin:0}
+h2{font-size:clamp(27px,3.6vw,42px);line-height:1.12;margin:0 0 14px;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}
+a{color:var(--amber)}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.intro{padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(40px,6vw,88px)}
+.intro p{font-size:clamp(18px,1.8vw,22px);line-height:1.5}
+.status{color:var(--soft)}
+.row{display:grid;grid-template-columns:3fr 2fr;gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:clamp(48px,7vw,104px)}
+.row.flip{grid-template-columns:2fr 3fr}
+.row.flip img{order:2}
+ul{margin:0;padding-left:1.1em}
 li{margin-bottom:8px}
-.date{color:#655d50}
-a{color:#8a3f0c}
+li::marker{color:var(--amber)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);margin-bottom:clamp(48px,7vw,104px)}
+.dusk{background:linear-gradient(#5b4438,#80503c);padding-block:clamp(36px,5vw,72px)}
+footer.wrap{padding-block:32px 48px;color:var(--soft)}
+footer a{display:inline-block;padding:10px 0;margin-right:24px}
+@media(max-width:760px){
+.row,.row.flip{grid-template-columns:minmax(0,1fr)}
+.row.flip img{order:0}
+.row img,.pair img{width:calc(100% + 2*max(5vw,16px));max-width:none;margin-inline:calc(-1*max(5vw,16px))}
+.pair{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
+<header>
+<h1><picture>
+<source media="(max-width:760px)" srcset="img/hero-phone.jpg">
+<img src="img/hero.jpg" alt="Downwind">
+</picture></h1>
+</header>
 <main>
-<h1>Downwind Privacy Policy</h1>
-<p class="date">Dumb Rock Studios. Effective December 24, 2026.</p>
+<section class="wrap intro">
+<h2>The wind just changed. Did the herd catch your scent?</h2>
+<p>Downwind is a VR hunting game about patience. Explore an Appalachian-style forest of ridges, ponds, trails and swamp, and learn when to move and when to hold still. Animals can see, hear and smell you, so where you stand matters as much as how well you aim.</p>
+<p class="status">In development for Meta Quest.</p>
+</section>
 
-<p>This policy covers the VR game Downwind, made by Dumb Rock Studios ("we", "us"). In short: the game has no accounts, ads or analytics, and we don't run any servers that receive your data. Your progress stays on your headset.</p>
-
-<h2>Data stored on your headset</h2>
-<p>The game saves these on your device so you can pick up where you left off:</p>
+<div class="wrap">
+<section class="row">
+<img src="img/stag.jpg" width="1600" height="900" alt="A stag stands in a grassy meadow with a doe walking behind it">
+<div>
+<h2>The hunt</h2>
 <ul>
-<li><strong>Game progress:</strong> your in-game money, the gear you own and where you carry it.</li>
-<li><strong>Settings:</strong> your choices in the game's menu.</li>
-<li><strong>Body fit:</strong> the body settings used to fit the in-game body to you.</li>
+<li>Track deer, foxes and bears at dawn and dusk</li>
+<li>Check the wind and stay out of their noses</li>
+<li>Follow the trail after a shot</li>
+<li>Keep your distance from bears. They charge.</li>
 </ul>
-<p>We don't receive this data and can't see it.</p>
+</div>
+</section>
 
-<h2>Data used while you play</h2>
-<p>The game uses the position and movement of your headset and controllers to show the world and move your hands. It doesn't save a recording of your movement or send it to us. The game doesn't use your microphone, camera images, contacts or precise location.</p>
-
-<h2>Internet connection check</h2>
-<p>When the game starts, the Unreal Engine software it is built on checks whether your headset is online by contacting example.com and google.com. As with any internet connection, those sites receive your IP address and basic connection details. We don't receive anything from this check. Google explains how it handles data in its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
-
-<h2>Co-op play</h2>
-<p>Co-op is optional and works between headsets on the same local network. If you host or join a game, your headset shares the following with other devices on that network so you can find and see each other:</p>
+<section class="row flip">
+<img src="img/tablet.jpg" width="1600" height="900" loading="lazy" alt="A rugged field tablet on a wooden table, showing a map, the wind direction and the hours of legal light">
+<div>
+<h2>Hands-on gear</h2>
 <ul>
-<li>your local network address, and a device name and ID used for the session</li>
-<li>your head and hand positions, and what you do in the game</li>
+<li>Work the bolt, load magazines and drop them by hand</li>
+<li>Turn the scope ring to zoom in</li>
+<li>Spot game with binoculars and find your way with a GPS</li>
+<li>Sling your rifle and reach over your shoulder for your pack</li>
 </ul>
-<p>This data goes directly between the headsets. It doesn't pass through us, and we don't keep it.</p>
+</div>
+</section>
 
-<h2>Sharing</h2>
-<p>We don't collect your personal data through the game, so we have none to sell or share.</p>
+<div class="pair">
+<img src="img/bear.jpg" width="1600" height="900" loading="lazy" alt="A brown bear walks across bare ground at the edge of the forest">
+<img src="img/fox.jpg" width="1600" height="900" loading="lazy" alt="A red fox walks through tall grass">
+</div>
 
-<h2>Meta</h2>
-<p>You get and run the game through Meta's store and headset. Meta handles data under its own <a href="https://www.meta.com/legal/privacy-policy/">privacy policy</a>. Meta may give us store and performance statistics, such as download numbers and crash reports, which we use only to run and improve the game. If backup is turned on for your headset, Meta may also store a copy of your saved game.</p>
+<section class="row">
+<img src="img/bridge.jpg" width="1600" height="900" loading="lazy" alt="A log bridge with railings crosses a river in the forest">
+<div>
+<h2>Camp and shop</h2>
+<ul>
+<li>Earn a bounty for each animal and spend it at the Trading Post</li>
+<li>Choose your gear from the locker at camp</li>
+<li>Set the time of day and other settings to suit you</li>
+</ul>
+</div>
+</section>
+</div>
 
-<h2>Deleting your data</h2>
-<p>To delete the data stored on your headset, uninstall Downwind. If your headset backs up app data, you can manage or delete that backup in your Meta settings.</p>
-<p>You can also email us at <a href="mailto:dumbrockstudios@gmail.com">dumbrockstudios@gmail.com</a> with any deletion request or question, and we'll help. If you have emailed us, you can ask us to delete those messages too.</p>
-
-<h2>Children</h2>
-<p>We don't knowingly collect personal data from anyone through the game, including children.</p>
-
-<h2>Changes</h2>
-<p>If the game starts handling data differently, we'll update this page and the date at the top before the change goes live.</p>
-
-<h2>Contact</h2>
-<p>Dumb Rock Studios: <a href="mailto:dumbrockstudios@gmail.com">dumbrockstudios@gmail.com</a></p>
+<section class="dusk"><div class="wrap">
+<h2>Experimental co-op</h2>
+<p>Hunt with other players on the same Wi-Fi network. Co-op is still being tested, so expect some rough edges.</p>
+</div></section>
 </main>
+<footer class="wrap">
+<p>Downwind is made by Dumb Rock Studios. Screenshots were taken on PC.</p>
+<a href="mailto:dumbrockstudios@gmail.com">dumbrockstudios@gmail.com</a>
+<a href="privacy.html">Privacy policy</a>
+</footer>
 </body>
 </html>
